@@ -1,3 +1,11 @@
+# Joka Meditates
+
+Website of Joka Meditates, the meditation and wellbeing club at IIM Calcutta: **https://jokameditates.org**
+
+It holds the breathing and practice guides, the newsletter archive, session notices, campus support contacts and a page of outside offers and volunteering options (`/beyond`). Built with Next.js 14. Run it locally with `npm install` then `npx next dev -p 3123`.
+
+---
+
 # Joka Meditates Assets Directory
 
 This directory contains public assets for the **Joka Meditates** website. To keep the project clean, lightweight, and maintainable, please follow the guidelines below when modifying or adding files.
