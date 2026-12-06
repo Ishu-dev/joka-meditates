@@ -69,3 +69,35 @@ export const otherWellbeing = [
     href: "https://mpowerminds.com",
   },
 ];
+
+// Offers that reached the club's inbox between August and December 2026 and
+// that the president chose to pass on to members on 6 December 2026. Each
+// description restates what the sender wrote. None is a partnership or an
+// endorsement, and none was tried by the club before listing.
+export const offers = [
+  {
+    name: "2hives 30-day listening challenge",
+    what: "Ten minutes of guided listening a day, free, for ages 18 and over. Runs 21 December 2026 to 19 January 2027; joining closes on 26 December. It has a focus and study track.",
+    href: "https://2hives.com/challenge",
+  },
+  {
+    name: "Khushbu Agarwal, yoga in Kolkata",
+    what: "A Kolkata yoga teacher with 500 hours of training who teaches Hatha, Vinyasa, Ashtanga and restorative yoga, plus meditation and relaxation. She offered classes and workshops to the IIM Calcutta community.",
+    href: "https://www.instagram.com/khushbuagarwalyoga",
+  },
+  {
+    name: "Spiritual Conscious, online meditation",
+    what: "A Bengaluru group offering online meditation sessions with Siddha Guru Pushkara Purvajna, in English and Kannada. Talks are on their YouTube channel.",
+    href: "https://www.youtube.com/@SpiritualConscious",
+  },
+  {
+    name: "Mala, a japa app",
+    what: "A free phone app that turns the screen into a 108-bead mala with a soft bell for each bead. The free plan gives 2 malas and 2 breathing sessions every 30 days.",
+    href: "https://malaspace.com",
+  },
+  {
+    name: "Myo Devine Vision, YouTube videos",
+    what: "A UK channel with free videos on self-awareness, confidence, inner peace and resilience.",
+    href: "https://youtube.com/@myodevinevision",
+  },
+];
