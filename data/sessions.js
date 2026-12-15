@@ -5,12 +5,62 @@
 
 export const sessions = [
   {
+    date: "2026-12-12",
+    title: "Happiness Amid the Hustle",
+    place: "L-52",
+    with: "Shreyans Mehta, IIM Calcutta alumnus, ex-McKinsey, meditation coach",
+    note: "An hour on staying calm and sharp through placements, 5:45 to 6:45 PM.",
+  },
+  {
+    date: "2026-12-08",
+    title: "The Bhagavad Gita for career resilience",
+    place: "MCHV Bhilwara Seminarium",
+    with: "ISKCON Kolkata",
+    note: "A talk at 4:15 PM, with high tea after.",
+  },
+  {
+    date: "2026-12-05",
+    title: "An evening sitting with Daaji",
+    place: "Heartfulness centre, Madurdaha",
+    with: "Heartfulness",
+    note: "Daaji, the guide of Heartfulness, was in Kolkata that weekend. Cabs left from the NAB at about 4 PM and the sitting began at 6 PM.",
+  },
+  {
+    date: "2026-12-03",
+    title: "A first sitting, online",
+    place: "Google Meet",
+    with: "A Heartfulness trainer",
+    note: "A short sitting from 7:30 to 8:00 PM for anyone meeting Daaji that weekend for the first time.",
+  },
+  {
+    date: "2026-10-31",
+    until: "2026-11-01",
+    title: "Skill seminar with The Art of Living",
+    place: "L-21",
+    with: "CEMS and The Art of Living",
+    note: "Two days, 11 AM to 1 PM, open to walk-ins. The second day was on focus: handling distraction and deciding better, ending with guided pranayama and meditation.",
+  },
+  {
+    date: "2026-10-01",
+    title: "Blood donation camp",
+    place: "Tata Hall",
+    with: "INCA",
+    note: "From 10:30 AM. INCA ran the camp and the club reminded the batch on the morning.",
+  },
+  {
     date: "2026-09-19",
     title: "An evening with Minal Shanghavi",
     place: "NAB N22",
     with: "CEMS Club Calcutta",
     note: "Ashtanga Yoga and where meditation sits in it, then a 25-minute Heartfulness meditation and his own story of keeping the practice through corporate life.",
     photo: { src: "/photos/minal-shanghavi-2026-n22.jpg", w: 2400, h: 1800, alt: "A full classroom in NAB N22 listening to Minal Shanghavi, slides on two screens behind him" },
+  },
+  {
+    date: "2026-09-13",
+    title: "An online sitting with Sunil Sarkar",
+    place: "Online",
+    with: "Sunil Sarkar, Heartfulness",
+    note: "The second session in a row with him, at 6 PM, about making the practice a habit.",
   },
   {
     date: "2026-09-12",
