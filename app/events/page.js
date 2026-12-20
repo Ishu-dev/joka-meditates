@@ -48,6 +48,33 @@ const yesPlus = [
   },
 ];
 
+const yesPlusClips = [
+  {
+    title: "An evening bhajan jam session, an initiative by juniors, as part of the promotion.",
+    clips: [
+      { src: "/events/yesplus/jam-session.mp4", poster: "/events/yesplus/jam-session-poster.jpg", label: "Bhajan jam session, clip 1 of 4" },
+      { src: "/events/yesplus/jam-02.mp4", wide: true, poster: "/events/yesplus/jam-02.jpg", label: "Bhajan jam session, clip 2 of 4" },
+      { src: "/events/yesplus/jam-03.mp4", wide: true, poster: "/events/yesplus/jam-03.jpg", label: "Bhajan jam session, clip 3 of 4" },
+      { src: "/events/yesplus/jam-04.mp4", poster: "/events/yesplus/jam-04.jpg", label: "Bhajan jam session, clip 4 of 4" },
+    ],
+  },
+  {
+    title: "The volunteers, without sound.",
+    clips: [
+      { src: "/events/yesplus/volunteer-01.mp4", poster: "/events/yesplus/volunteer-01.jpg", silent: true, label: "A volunteer speaking to the camera, no sound" },
+      { src: "/events/yesplus/volunteer-02.mp4", poster: "/events/yesplus/volunteer-02.jpg", silent: true, label: "A volunteer speaking to the camera, no sound" },
+      { src: "/events/yesplus/volunteer-03.mp4", poster: "/events/yesplus/volunteer-03.jpg", silent: true, label: "A volunteer speaking to the camera, no sound" },
+    ],
+  },
+  {
+    title: "The last morning, without sound.",
+    clips: [
+      { src: "/events/yesplus/last-morning-01.mp4", wide: true, poster: "/events/yesplus/last-morning-01.jpg", silent: true, label: "Participants and facilitators posing for the final group photo, no sound" },
+      { src: "/events/yesplus/last-morning-02.mp4", wide: true, poster: "/events/yesplus/last-morning-02.jpg", silent: true, label: "A short clip of the final group photo, no sound" },
+    ],
+  },
+];
+
 export default function EventsPage() {
   // a year with one or two rows shares a section with the year before it
   const groups = [];
@@ -100,18 +127,28 @@ export default function EventsPage() {
             </ul>
           </div>
         ))}
-        <div className="wrap stack">
-          <p className="title">An evening bhajan jam session, an initiative by juniors, as part of the promotion.</p>
-          <video
-            controls
-            preload="none"
-            playsInline
-            poster="/events/yesplus/jam-session-poster.jpg"
-            style={{ width: "100%", maxWidth: "22rem", borderRadius: "0.75rem" }}
-          >
-            <source src="/events/yesplus/jam-session.mp4" type="video/mp4" />
-          </video>
-        </div>
+        {yesPlusClips.map((group) => (
+          <div key={group.title} className="more">
+            <p className="wrap title">{group.title}</p>
+            <ul className="rail" tabIndex={0} aria-label={group.title}>
+              {group.clips.map((c) => (
+                <li key={c.src}>
+                  <video
+                    controls
+                    preload="none"
+                    playsInline
+                    muted={c.silent}
+                    poster={c.poster}
+                    aria-label={c.label}
+                    style={c.wide ? { width: "min(80vw, 34rem)", height: "auto", borderRadius: "0.75rem" } : { height: "22rem", width: "auto", maxWidth: "80vw", borderRadius: "0.75rem" }}
+                  >
+                    <source src={c.src} type="video/mp4" />
+                  </video>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </section>
 
       <section className="band field-sun cut-a" aria-labelledby="yd-h">
