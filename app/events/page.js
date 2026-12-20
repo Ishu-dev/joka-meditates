@@ -83,7 +83,7 @@ export default function EventsPage() {
           </h2>
           <p className="lead">
             Four mornings at the Lake View Hostel mess with The Art of Living, 7 to 9 AM: yoga, pranayama and breathwork
-            on a white floor sheet, and a bhajan jam session around a keyboard.
+            on a white floor sheet.
           </p>
         </div>
         {yesPlus.map((day) => (
@@ -99,7 +99,7 @@ export default function EventsPage() {
           </div>
         ))}
         <div className="wrap stack">
-          <p className="title">A bhajan jam during the programme.</p>
+          <p className="title">An evening bhajan jam session, an initiative by juniors, as part of the promotion.</p>
           <video
             controls
             preload="none"

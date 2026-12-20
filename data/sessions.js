@@ -10,7 +10,7 @@ export const sessions = [
     title: "YES!+ with The Art of Living",
     place: "Lake View Hostel mess, first floor",
     with: "The Art of Living",
-    note: "Four mornings, 7 to 9 AM, of yoga, pranayama and breathwork, with a bhajan jam session on the side.",
+    note: "Hosted by the club with The Art of Living: four mornings, 7 to 9 AM, of yoga, pranayama and breathwork. An evening bhajan jam session, an initiative by juniors, was part of the promotion.",
   },
   {
     date: "2026-12-12",
@@ -53,7 +53,7 @@ export const sessions = [
     title: "Blood donation camp",
     place: "Tata Hall",
     with: "INCA",
-    note: "From 10:30 AM. INCA ran the camp and the club reminded the batch on the morning.",
+    note: "From 10:30 AM. Hosted by the club with INCA, with club volunteers on the ground until the camp ended.",
   },
   {
     date: "2026-09-19",
@@ -100,6 +100,13 @@ export const sessions = [
     with: "Anandam Foundation",
     note: "A 6:30 AM session for the campus: the Director, faculty, staff and students on the mat together.",
     photo: { src: "/photos/yoga-day-2026-hall.jpg", w: 2400, h: 1600, alt: "A hall full of people in white IIM Calcutta T-shirts sitting cross-legged on yoga mats" },
+  },
+  {
+    date: "2026-06-21",
+    title: "Yoga for Mental Health and Emotional Well-Being",
+    place: "Online, Google Meet",
+    with: "Madhavi Ganapathi, psychologist, criminologist and social activist",
+    note: "An online talk from 4 to 5 PM on Yoga Day, hosted by the club.",
   },
   {
     date: "2026-02-15",
