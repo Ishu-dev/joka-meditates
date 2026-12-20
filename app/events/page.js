@@ -15,14 +15,13 @@ const yesPlus = [
     title: "Day 1, 17 December.",
     photos: [
       { src: "/events/yesplus/yesplus-2026-05.jpg", w: 1280, h: 960, alt: "A facilitator speaks to participants seated on mats in the hall" },
-      { src: "/events/yesplus/yesplus-2026-09.jpg", w: 1600, h: 1200, alt: "Participants seated on mats in the hall as a facilitator addresses the group" },
     ],
   },
   {
     title: "Day 2, 18 December.",
     photos: [
       { src: "/events/yesplus/yesplus-2026-10.jpg", w: 1280, h: 960, alt: "A wide view of the hall with participants on the white floor sheet and the facilitators at the front" },
-      { src: "/events/yesplus/yesplus-2026-07.jpg", w: 1600, h: 1200, alt: "A wide view of the hall during a YES!+ session" },
+      { src: "/events/yesplus/yesplus-2026-14.jpg", w: 1280, h: 960, alt: "Participants seated on the white floor sheet facing the facilitators at the far end of the hall" },
       { src: "/events/yesplus/yesplus-2026-11.jpg", w: 1600, h: 2134, alt: "Facilitators speaking from chairs in front of seated participants" },
     ],
   },
@@ -33,6 +32,8 @@ const yesPlus = [
       { src: "/events/yesplus/yesplus-2026-04.jpg", w: 1280, h: 960, alt: "Participants standing in a circle with their arms stretched out during a YES!+ practice" },
       { src: "/events/yesplus/yesplus-2026-12.jpg", w: 960, h: 1280, alt: "A facilitator with a microphone speaks to participants seated on the white floor sheet" },
       { src: "/events/yesplus/yesplus-2026-13.jpg", w: 1280, h: 960, alt: "Participants seated on the white floor sheet facing the facilitators" },
+      { src: "/events/yesplus/yesplus-2026-15.jpg", w: 960, h: 1280, alt: "The hall laid with the white floor sheet before the session" },
+      { src: "/events/yesplus/yesplus-2026-16.jpg", w: 1280, h: 960, alt: "Participants sitting on the white floor sheet during a session" },
     ],
   },
   {
@@ -42,6 +43,7 @@ const yesPlus = [
       { src: "/events/yesplus/yesplus-2026-02.jpg", w: 1280, h: 960, alt: "Participants seated on a white floor sheet during a YES!+ session while the facilitators speak from chairs" },
       { src: "/events/yesplus/yesplus-2026-06.jpg", w: 1280, h: 960, alt: "Participants sitting spread across the white floor sheet in the hall" },
       { src: "/events/yesplus/yesplus-2026-08.jpg", w: 1280, h: 960, alt: "Participants sitting in a close circle during a session" },
+      { src: "/events/yesplus/yesplus-2026-17.jpg", w: 1600, h: 1200, alt: "Four volunteers smiling and giving a thumbs up in the hall" },
     ],
   },
 ];
