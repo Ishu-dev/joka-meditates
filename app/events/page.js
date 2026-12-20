@@ -11,14 +11,39 @@ export const metadata = {
 const yogaDay = Array.from({ length: 17 }, (_, i) => `/events/yoga-day-${String(i + 1).padStart(2, "0")}.jpg`);
 
 const yesPlus = [
-  { src: "/events/yesplus/yesplus-2026-01.jpg", w: 1600, h: 740, alt: "The YES!+ participants and facilitators standing together after the last session, hands folded" },
-  { src: "/events/yesplus/yesplus-2026-02.jpg", w: 1280, h: 960, alt: "Participants seated on a white floor sheet during a YES!+ session while the facilitators speak from chairs" },
-  { src: "/events/yesplus/yesplus-2026-03.jpg", w: 1280, h: 960, alt: "Participants in a standing forward bend during a YES!+ practice" },
-  { src: "/events/yesplus/yesplus-2026-04.jpg", w: 1280, h: 960, alt: "Participants standing in a circle with their arms stretched out during a YES!+ practice" },
-  { src: "/events/yesplus/yesplus-2026-05.jpg", w: 1280, h: 960, alt: "A facilitator speaks to participants seated on mats in the hall" },
-  { src: "/events/yesplus/yesplus-2026-06.jpg", w: 1280, h: 960, alt: "Participants sitting spread across the white floor sheet in the hall" },
-  { src: "/events/yesplus/yesplus-2026-07.jpg", w: 1600, h: 1200, alt: "A wide view of the hall during a YES!+ session" },
-  { src: "/events/yesplus/yesplus-2026-08.jpg", w: 1280, h: 960, alt: "Participants sitting in a close circle during a session" },
+  {
+    title: "Day 1, 17 December.",
+    photos: [
+      { src: "/events/yesplus/yesplus-2026-05.jpg", w: 1280, h: 960, alt: "A facilitator speaks to participants seated on mats in the hall" },
+      { src: "/events/yesplus/yesplus-2026-09.jpg", w: 1600, h: 1200, alt: "Participants seated on mats in the hall as a facilitator addresses the group" },
+    ],
+  },
+  {
+    title: "Day 2, 18 December.",
+    photos: [
+      { src: "/events/yesplus/yesplus-2026-10.jpg", w: 1280, h: 960, alt: "A wide view of the hall with participants on the white floor sheet and the facilitators at the front" },
+      { src: "/events/yesplus/yesplus-2026-07.jpg", w: 1600, h: 1200, alt: "A wide view of the hall during a YES!+ session" },
+      { src: "/events/yesplus/yesplus-2026-11.jpg", w: 1600, h: 2134, alt: "Facilitators speaking from chairs in front of seated participants" },
+    ],
+  },
+  {
+    title: "Day 3, 19 December.",
+    photos: [
+      { src: "/events/yesplus/yesplus-2026-03.jpg", w: 1280, h: 960, alt: "Participants in a standing forward bend during a YES!+ practice" },
+      { src: "/events/yesplus/yesplus-2026-04.jpg", w: 1280, h: 960, alt: "Participants standing in a circle with their arms stretched out during a YES!+ practice" },
+      { src: "/events/yesplus/yesplus-2026-12.jpg", w: 960, h: 1280, alt: "A facilitator with a microphone speaks to participants seated on the white floor sheet" },
+      { src: "/events/yesplus/yesplus-2026-13.jpg", w: 1280, h: 960, alt: "Participants seated on the white floor sheet facing the facilitators" },
+    ],
+  },
+  {
+    title: "Day 4, 20 December.",
+    photos: [
+      { src: "/events/yesplus/yesplus-2026-01.jpg", w: 1600, h: 740, alt: "The YES!+ participants and facilitators standing together after the last session, hands folded" },
+      { src: "/events/yesplus/yesplus-2026-02.jpg", w: 1280, h: 960, alt: "Participants seated on a white floor sheet during a YES!+ session while the facilitators speak from chairs" },
+      { src: "/events/yesplus/yesplus-2026-06.jpg", w: 1280, h: 960, alt: "Participants sitting spread across the white floor sheet in the hall" },
+      { src: "/events/yesplus/yesplus-2026-08.jpg", w: 1280, h: 960, alt: "Participants sitting in a close circle during a session" },
+    ],
+  },
 ];
 
 export default function EventsPage() {
@@ -61,13 +86,18 @@ export default function EventsPage() {
             on a white floor sheet, and a bhajan jam session around a keyboard.
           </p>
         </div>
-        <ul className="rail" tabIndex={0} aria-label="Photographs from YES!+, December 2026">
-          {yesPlus.map((ph) => (
-            <li key={ph.src}>
-              <Image src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} sizes="(min-width: 60rem) 34vw, 80vw" />
-            </li>
-          ))}
-        </ul>
+        {yesPlus.map((day) => (
+          <div key={day.title} className="more">
+            <p className="wrap title">{day.title}</p>
+            <ul className="rail" tabIndex={0} aria-label={`Photographs from YES!+, ${day.title}`}>
+              {day.photos.map((ph) => (
+                <li key={ph.src}>
+                  <Image src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} sizes="(min-width: 60rem) 34vw, 80vw" />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
         <div className="wrap stack">
           <p className="title">A bhajan jam during the programme.</p>
           <video
