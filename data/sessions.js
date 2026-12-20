@@ -5,6 +5,14 @@
 
 export const sessions = [
   {
+    date: "2026-12-17",
+    until: "2026-12-20",
+    title: "YES!+ with The Art of Living",
+    place: "Lake View Hostel mess, first floor",
+    with: "The Art of Living",
+    note: "Four mornings, 7 to 9 AM, of yoga, pranayama and breathwork, with a bhajan jam session on the side.",
+  },
+  {
     date: "2026-12-12",
     title: "Happiness Amid the Hustle",
     place: "L-52",

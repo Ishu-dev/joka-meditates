@@ -10,6 +10,17 @@ export const metadata = {
 
 const yogaDay = Array.from({ length: 17 }, (_, i) => `/events/yoga-day-${String(i + 1).padStart(2, "0")}.jpg`);
 
+const yesPlus = [
+  { src: "/events/yesplus/yesplus-2026-01.jpg", w: 1600, h: 740, alt: "The YES!+ participants and facilitators standing together after the last session, hands folded" },
+  { src: "/events/yesplus/yesplus-2026-02.jpg", w: 1280, h: 960, alt: "Participants seated on a white floor sheet during a YES!+ session while the facilitators speak from chairs" },
+  { src: "/events/yesplus/yesplus-2026-03.jpg", w: 1280, h: 960, alt: "Participants in a standing forward bend during a YES!+ practice" },
+  { src: "/events/yesplus/yesplus-2026-04.jpg", w: 1280, h: 960, alt: "Participants standing in a circle with their arms stretched out during a YES!+ practice" },
+  { src: "/events/yesplus/yesplus-2026-05.jpg", w: 1280, h: 960, alt: "A facilitator speaks to participants seated on mats in the hall" },
+  { src: "/events/yesplus/yesplus-2026-06.jpg", w: 1280, h: 960, alt: "Participants sitting spread across the white floor sheet in the hall" },
+  { src: "/events/yesplus/yesplus-2026-07.jpg", w: 1600, h: 1200, alt: "A wide view of the hall during a YES!+ session" },
+  { src: "/events/yesplus/yesplus-2026-08.jpg", w: 1280, h: 960, alt: "Participants sitting in a close circle during a session" },
+];
+
 export default function EventsPage() {
   // a year with one or two rows shares a section with the year before it
   const groups = [];
@@ -37,6 +48,37 @@ export default function EventsPage() {
             </span>
             , in the WhatsApp circle first.
           </p>
+        </div>
+      </section>
+
+      <section className="band" aria-labelledby="yp-h">
+        <div className="wrap stack">
+          <h2 id="yp-h" className="head head--wide">
+            YES!+, 17 to 20 December 2026.
+          </h2>
+          <p className="lead">
+            Four mornings at the Lake View Hostel mess with The Art of Living, 7 to 9 AM: yoga, pranayama and breathwork
+            on a white floor sheet, and a bhajan jam session around a keyboard.
+          </p>
+        </div>
+        <ul className="rail" tabIndex={0} aria-label="Photographs from YES!+, December 2026">
+          {yesPlus.map((ph) => (
+            <li key={ph.src}>
+              <Image src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} sizes="(min-width: 60rem) 34vw, 80vw" />
+            </li>
+          ))}
+        </ul>
+        <div className="wrap stack">
+          <p className="title">A bhajan jam during the programme.</p>
+          <video
+            controls
+            preload="none"
+            playsInline
+            poster="/events/yesplus/jam-session-poster.jpg"
+            style={{ width: "100%", maxWidth: "22rem", borderRadius: "0.75rem" }}
+          >
+            <source src="/events/yesplus/jam-session.mp4" type="video/mp4" />
+          </video>
         </div>
       </section>
 
