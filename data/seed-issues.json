@@ -985,7 +985,7 @@
     "slug": "issue-07",
     "number": 7,
     "title": "Blood Donation Camp, 1 October",
-    "subtitle": "The INCA blood donation camp ran on Thursday 1 October at Tata Hall, from 10:30 AM.",
+    "subtitle": "A blood donation camp co-hosted by Joka Meditates and INCA on Thursday 1 October at Tata Hall, from 10:30 AM.",
     "published_at": "2026-10-01T04:27:00Z",
     "content": [
       {
@@ -994,11 +994,11 @@
       },
       {
         "type": "lede",
-        "text": "INCA held a blood donation camp on Thursday 1 October 2026 at Tata Hall, starting at 10:30 AM. Joka Meditates sent this reminder on the morning of the camp, in support of the drive."
+        "text": "Joka Meditates and INCA co-hosted a blood donation camp on Thursday 1 October 2026 at Tata Hall, starting at 10:30 AM. Our volunteers were on the ground until the camp ended."
       },
       {
         "type": "intro",
-        "text": "A reminder to the mail INCA sent the day before."
+        "text": "This mail went out on the morning of the camp."
       },
       {
         "type": "divider"
@@ -1043,7 +1043,7 @@
       },
       {
         "type": "callout",
-        "text": "In support of the INCA blood donation drive."
+        "text": "Co-hosted by Joka Meditates and INCA."
       }
     ]
   },

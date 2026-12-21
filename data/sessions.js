@@ -53,7 +53,7 @@ export const sessions = [
     title: "Blood donation camp",
     place: "Tata Hall",
     with: "INCA",
-    note: "From 10:30 AM. Hosted by the club with INCA, with club volunteers on the ground until the camp ended.",
+    note: "From 10:30 AM. Co-hosted by the club and INCA, with club volunteers on the ground until the camp ended.",
   },
   {
     date: "2026-09-19",
