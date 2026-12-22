@@ -15,6 +15,7 @@ const yesPlus = [
     title: "Day 1, 17 December.",
     photos: [
       { src: "/events/yesplus/yesplus-2026-05.jpg", w: 1280, h: 960, alt: "A facilitator speaks to participants seated on mats in the hall" },
+      { src: "/events/yesplus/yesplus-2026-18.jpg", w: 1600, h: 1200, alt: "Participants on mats facing the facilitator and the screen at the far end of the hall" },
     ],
   },
   {
@@ -34,6 +35,8 @@ const yesPlus = [
       { src: "/events/yesplus/yesplus-2026-13.jpg", w: 1280, h: 960, alt: "Participants seated on the white floor sheet facing the facilitators" },
       { src: "/events/yesplus/yesplus-2026-15.jpg", w: 960, h: 1280, alt: "The hall laid with the white floor sheet before the session" },
       { src: "/events/yesplus/yesplus-2026-16.jpg", w: 1280, h: 960, alt: "Participants sitting on the white floor sheet during a session" },
+      { src: "/events/yesplus/yesplus-2026-19.jpg", w: 1280, h: 960, alt: "Facilitators seated on chairs talking with participants on the white floor sheet" },
+      { src: "/events/yesplus/yesplus-2026-20.jpg", w: 1280, h: 960, alt: "Participants raising their hands during a conversation with the three facilitators" },
     ],
   },
   {
@@ -46,6 +49,15 @@ const yesPlus = [
       { src: "/events/yesplus/yesplus-2026-17.jpg", w: 1600, h: 1200, alt: "Four volunteers smiling and giving a thumbs up in the hall" },
     ],
   },
+  {
+    title: "More from the hall.",
+    photos: [
+      { src: "/events/yesplus/yesplus-2026-21.jpg", w: 1280, h: 960, alt: "Participants in a downward-facing dog on the white floor sheet" },
+      { src: "/events/yesplus/yesplus-2026-22.jpg", w: 1280, h: 960, alt: "Participants in cobra pose on the white floor sheet as a facilitator leads from the front" },
+      { src: "/events/yesplus/yesplus-2026-23.jpg", w: 1280, h: 960, alt: "Participants moving through a yoga sequence in the hall" },
+      { src: "/events/yesplus/yesplus-2026-24.jpg", w: 1280, h: 960, alt: "Participants seated in a wide circle around the facilitators" },
+    ],
+  },
 ];
 
 const yesPlusClips = [
@@ -56,6 +68,14 @@ const yesPlusClips = [
       { src: "/events/yesplus/jam-02.mp4", wide: true, poster: "/events/yesplus/jam-02.jpg", label: "Bhajan jam session, clip 2 of 4" },
       { src: "/events/yesplus/jam-03.mp4", wide: true, poster: "/events/yesplus/jam-03.jpg", label: "Bhajan jam session, clip 3 of 4" },
       { src: "/events/yesplus/jam-04.mp4", poster: "/events/yesplus/jam-04.jpg", label: "Bhajan jam session, clip 4 of 4" },
+    ],
+  },
+  {
+    title: "In the hall.",
+    clips: [
+      { src: "/events/yesplus/hall-01.mp4", wide: true, poster: "/events/yesplus/hall-01.jpg", label: "Participants moving through an exercise in the hall" },
+      { src: "/events/yesplus/hall-02.mp4", wide: true, poster: "/events/yesplus/hall-02.jpg", label: "A sharing circle with the facilitators at the front" },
+      { src: "/events/yesplus/hall-03.mp4", poster: "/events/yesplus/hall-03.jpg", label: "Participants kneeling with their arms raised during a breathing practice" },
     ],
   },
   {
